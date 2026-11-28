@@ -1,0 +1,154 @@
+{
+  "services": {
+    "detailing": {
+      "packages": [
+        {
+          "id": "showroom-reset",
+          "name": "The Showroom Reset",
+          "price": 299,
+          "currency": "GBP",
+          "description": "Essential detail bringing your vehicle back to showroom condition"
+        },
+        {
+          "id": "instant-gloss",
+          "name": "Instant Gloss Recovery",
+          "price": 499,
+          "currency": "GBP",
+          "description": "Single-stage machine polishing for immediate gloss enhancement"
+        },
+        {
+          "id": "ultimate-restoration",
+          "name": "Ultimate Paint Restoration",
+          "price": 1699,
+          "currency": "GBP",
+          "description": "Multi-stage paint correction for show-winning finish"
+        }
+      ],
+      "startingFrom": 299
+    },
+    "ceramic": {
+      "packages": [
+        {
+          "id": "paintwork",
+          "name": "Crystal Serum Paintwork Coating",
+          "price": 799,
+          "currency": "GBP",
+          "description": "Professional ceramic coating for ultimate paint protection"
+        },
+        {
+          "id": "wheels",
+          "name": "C5 Wheel Armour Coating",
+          "price": 399,
+          "currency": "GBP",
+          "description": "Heat-resistant wheel protection"
+        },
+        {
+          "id": "ppf-vinyl",
+          "name": "Halo PPF & Vinyl Coating",
+          "price": 499,
+          "currency": "GBP",
+          "description": "Protection for wrapped surfaces"
+        },
+        {
+          "id": "leather",
+          "name": "L1 Leather Guard",
+          "price": 199,
+          "currency": "GBP",
+          "description": "Matte, abrasion-resistant leather protection"
+        },
+        {
+          "id": "fabric",
+          "name": "I1 Smart Fabric",
+          "price": 199,
+          "currency": "GBP",
+          "description": "Breathable coating for cloth seats and carpets"
+        },
+        {
+          "id": "trim",
+          "name": "C4 Permanent Trim",
+          "price": 199,
+          "currency": "GBP",
+          "description": "Restore and protect exterior trim"
+        },
+        {
+          "id": "glass",
+          "name": "G1 ClearVision Glass",
+          "price": 199,
+          "currency": "GBP",
+          "description": "Crystal-clear glass protection"
+        }
+      ],
+      "startingFrom": 199
+    },
+    "bodykits": {
+      "packages": [
+        {
+          "id": "full-kit",
+          "name": "Full Vehicle Bodykit Fitting",
+          "price": 550,
+          "currency": "GBP",
+          "description": "Complete bodykit installation"
+        },
+        {
+          "id": "front-splitter",
+          "name": "Front Splitter Fitting",
+          "price": 120,
+          "currency": "GBP",
+          "description": "Professional front splitter installation"
+        },
+        {
+          "id": "rear-diffuser",
+          "name": "Rear Diffuser Fitting",
+          "price": 120,
+          "currency": "GBP",
+          "description": "Precision rear diffuser fitting"
+        },
+        {
+          "id": "side-skirts",
+          "name": "Side Skirts Fitting",
+          "price": 150,
+          "currency": "GBP",
+          "description": "Side skirts installation"
+        },
+        {
+          "id": "spoiler",
+          "name": "Rear Spoiler/Wing Fitting",
+          "price": 180,
+          "currency": "GBP",
+          "description": "Rear spoiler or wing installation"
+        }
+      ],
+      "startingFrom": 120
+    },
+    "paintCorrection": {
+      "packages": [
+        {
+          "id": "single-stage",
+          "name": "Single-Stage Paint Correction",
+          "price": 599,
+          "currency": "GBP",
+          "description": "Remove light swirls and restore gloss"
+        },
+        {
+          "id": "two-stage",
+          "name": "Two-Stage Paint Correction",
+          "price": 999,
+          "currency": "GBP",
+          "description": "Remove moderate defects and enhance clarity"
+        },
+        {
+          "id": "multi-stage",
+          "name": "Multi-Stage Paint Correction",
+          "price": 1699,
+          "currency": "GBP",
+          "description": "Show-quality finish removing severe defects"
+        }
+      ],
+      "startingFrom": 599
+    }
+  },
+  "notes": {
+    "variablePrice": "Pricing depends on vehicle size and condition.",
+    "contactForQuote": "Contact us for a detailed quote tailored to your vehicle."
+  }
+}

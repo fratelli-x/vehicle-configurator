@@ -1,0 +1,306 @@
+[build]
+  publish = "site"
+
+# The Netlify UI can leave form scanning off. This overrides that so the next
+# deploy registers the static forms. Without it, Send returns a 404 page.
+[build.processing]
+  ignore_html_forms = false
+
+# Legacy Shopify paths. Both slash forms go to a different page, so these
+# are not trailing-slash rules on the same path. force is only on these
+# three legacy paths (and the catch-alls further down).
+[[redirects]]
+  from = "/pages/luxury-car-detailing-surrey"
+  to = "/locations/surrey/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/luxury-car-detailing-surrey/"
+  to = "/locations/surrey/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/bodykit-installation-london-surrey"
+  to = "/bodykits/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/bodykit-installation-london-surrey/"
+  to = "/bodykits/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/gallery"
+  to = "/gallery/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/about"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/reviews"
+  to = "/reviews/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/reviews/"
+  to = "/reviews/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/contact"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/booking-cancellation-refund-policy"
+  to = "/booking-policy/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/porsche-cayman-gt4-wing-installation"
+  to = "/projects/porsche-cayman-gt4-wing/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/porsche-911-sport-classic-paint-correction-ceramic-coating"
+  to = "/projects/porsche-911-sport-classic/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/ford-ranger-wide-arch-flare-installation"
+  to = "/projects/ford-ranger-wide-arch-flares/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/lamborghini-urus-restoration-case-study"
+  to = "/projects/lamborghini-urus-restoration-case-study/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/new-car-ceramic-coating-surrey"
+  to = "/projects/new-car-ceramic-coating-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/why-oem-styling-is-the-gold-standard"
+  to = "/projects/why-oem-styling-is-the-gold-standard/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/mercedes-a-class-ct-carbon-body-kit-installation"
+  to = "/projects/mercedes-a-class-ct-carbon-body-kit-installation/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/ceramic-coating-surrey-luxury-vehicle-protection-at-fx-detailing"
+  to = "/projects/ceramic-coating-surrey-luxury-vehicle-protection-at-fx-detailing/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/the-fx-masterclass-total-vehicle-reset-and-protection"
+  to = "/projects/the-fx-masterclass-total-vehicle-reset-and-protection/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/how-much-should-a-full-car-detail-cost-fx-detailings-complete-price-guide-for-surrey-london"
+  to = "/projects/how-much-should-a-full-car-detail-cost-fx-detailings-complete-price-guide-for-surrey-london/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/porsche-carrera-gt-detailing-surrey-fx-detailing"
+  to = "/projects/porsche-carrera-gt-detailing-surrey-fx-detailing/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/mclaren-570s-full-detail-ceramic-coating-surrey"
+  to = "/projects/mclaren-570s-full-detail-ceramic-coating-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/audi-r8-body-kit-installation-ceramic-coating-surrey"
+  to = "/projects/audi-r8-body-kit-installation-ceramic-coating-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/bmw-m4-competition-bodykit-installation-surrey"
+  to = "/projects/bmw-m4-competition-bodykit-installation-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/bmw-bodykit-ceramic-coating-surrey-fx-detailing"
+  to = "/projects/bmw-bodykit-ceramic-coating-surrey-fx-detailing/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/supercar-detailing-investment-london-surrey"
+  to = "/projects/supercar-detailing-investment-london-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/luxury-car-detailing-london-surrey-defined"
+  to = "/projects/luxury-car-detailing-london-surrey-defined/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/machine-polishing-surrey-porsche-911-singer-restoration-paint-correction"
+  to = "/projects/machine-polishing-surrey-porsche-911-singer-restoration-paint-correction/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/bmw-detailing-bodykit-installation-surrey"
+  to = "/projects/bmw-detailing-bodykit-installation-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/ct-carbon-authorised-bodykit-installer-surrey"
+  to = "/projects/ct-carbon-authorised-bodykit-installer-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/new-car-ceramic-coating-vs-dealer-sealant-surrey"
+  to = "/projects/new-car-ceramic-coating-vs-dealer-sealant-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/ph-neutral-car-detailing-products-surrey"
+  to = "/projects/ph-neutral-car-detailing-products-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/machine-polishing-luxury-cars-surrey-london"
+  to = "/projects/machine-polishing-luxury-cars-surrey-london/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/luxury-car-interior-detailing-surrey-london"
+  to = "/projects/luxury-car-interior-detailing-surrey-london/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/1961-jaguar-e-type-detailing-ceramic-coating-surrey"
+  to = "/projects/1961-jaguar-e-type-detailing-ceramic-coating-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/bmw-bodykit-installation-surrey"
+  to = "/projects/bmw-bodykit-installation-surrey/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/vehicle-machine-polishing"
+  to = "/projects/vehicle-machine-polishing/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/zak-brown-mclaren-f1-ceo-fx-detailing-review"
+  to = "/projects/zak-brown-mclaren-f1-ceo-fx-detailing-review/"
+  status = 301
+
+[[redirects]]
+  from = "/blogs/luxury-car-detailing-projects/fx-detailing-luxury-car-detailing-surrey-london"
+  to = "/projects/fx-detailing-luxury-car-detailing-surrey-london/"
+  status = 301
+
+# Old ceramic offer landers. Send them to the current ceramic page.
+# Do not redirect /ceramic/ itself, and do not send any new URL back to /pages/.
+[[redirects]]
+  from = "/pages/premium-ceramic-offer"
+  to = "/ceramic/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/new-car-ceramic-offer"
+  to = "/ceramic/"
+  status = 301
+
+# Leftover Shopify paths. Every specific /pages/ rule above must stay first,
+# or this wildcard would send those service pages to the homepage.
+# The three legacy paths at the top are listed with and without a slash.
+# Other specific rules are not duplicated: Netlify matches /page and /page/
+# as the same path, and a rule that sends a path to itself will loop.
+# force on the catch-alls stays, because these are not real pages.
+[[redirects]]
+  from = "/pages/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/collections/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/products/*"
+  to = "/"
+  status = 301
+  force = true
+
+# Service URL variations - redirect to canonical URLs
+[[redirects]]
+  from = "/services/ceramic-coating"
+  to = "/ceramic/"
+  status = 301
+
+[[redirects]]
+  from = "/services/paint-correction"
+  to = "/paint-correction/"
+  status = 301
+
+[[redirects]]
+  from = "/services/machine-polishing"
+  to = "/paint-correction/"
+  status = 301
+
+[[redirects]]
+  from = "/machine-polishing"
+  to = "/paint-correction/"
+  status = 301
+
+# Canonical host is set in the Netlify dashboard, not in the repo.
+# An apex-to-www rule here is rejected as an invalid proxy destination
+# and loops with that dashboard setting.
+# Do not force trailing slashes either. Netlify matches /page and /page/
+# as the same path, so /page -> /page/ redirects the page to itself.
+# Pretty URLs already forwards slashless paths to the trailing-slash URL.
+
+# Asset filenames are not content-hashed, so cache for a week and then revalidate.
+# HTML stays fresh. Put the asset rules before /* so the catch-all does not win first.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
