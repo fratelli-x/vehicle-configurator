@@ -1,0 +1,105 @@
+{
+  "primaryLocation": {
+    "name": "FX Detailing LTD",
+    "streetAddress": "The Barn, Westcoats Farm, Stan Hill",
+    "addressLocality": "Charlwood",
+    "addressRegion": "Surrey",
+    "postalCode": "RH6 0ES",
+    "addressCountry": "GB",
+    "latitude": 51.173278248394105,
+    "longitude": -0.2479991030269702,
+    "phone": "07548703902",
+    "phoneFormatted": "07548 703902",
+    "landline": "01293981474",
+    "landlineFormatted": "01293 981474",
+    "email": "enquiries@fxdetailing.co.uk",
+    "hours": "Monday – Friday, 9am – 5pm"
+  },
+  "serviceAreas": {
+    "surrey": {
+      "name": "Surrey",
+      "slug": "surrey",
+      "description": "Our primary studio location in Charlwood, Surrey",
+      "uniquePoints": [
+        "Studio location in Charlwood - 5 minutes from Gatwick",
+        "Full access to workshop, machine polishing bay, and ceramic coating facility",
+        "Secure enclosed parking for high-value vehicles",
+        "Direct M23 and M25 access for Surrey, Sussex and London clients"
+      ],
+      "localAreas": ["Redhill", "Reigate", "Horley", "Crawley", "Dorking", "Leatherhead", "Guildford", "Woking"]
+    },
+    "west-sussex": {
+      "name": "West Sussex",
+      "slug": "west-sussex",
+      "description": "Serving West Sussex from our Charlwood studio",
+      "uniquePoints": [
+        "15-20 minutes from Horsham and Crawley",
+        "Easy A23/M23 access from Brighton and coastal areas",
+        "Enclosed collection available for Chichester, Worthing, and surrounding areas",
+        "Specialist in South Downs supercar and performance vehicle detailing"
+      ],
+      "localAreas": ["Horsham", "Crawley", "Haywards Heath", "Worthing", "Chichester", "Brighton"]
+    },
+    "london": {
+      "name": "London",
+      "slug": "london",
+      "description": "Luxury car detailing for London clients",
+      "uniquePoints": [
+        "Discreet enclosed collection from Central London postcodes",
+        "Direct M25/M23 connection - 35 minutes from Chelsea, Kensington, Mayfair",
+        "Specialist in prestige London vehicles: Porsche, Ferrari, Lamborghini, McLaren",
+        "Secure storage available during multi-day detailing and ceramic coating"
+      ],
+      "localAreas": ["Chelsea", "Kensington", "Mayfair", "Knightsbridge", "South Kensington", "Belgravia", "Westminster"]
+    },
+    "kent": {
+      "name": "Kent",
+      "slug": "kent",
+      "description": "Serving Kent from Charlwood",
+      "uniquePoints": [
+        "M25 access for Sevenoaks, Tunbridge Wells, and West Kent",
+        "30-40 minutes from Bromley and Kent borders",
+        "Enclosed collection available across Kent",
+        "Full ceramic coating and bodykit services for Kent-based performance cars"
+      ],
+      "localAreas": ["Sevenoaks", "Tunbridge Wells", "Bromley", "Orpington", "Tonbridge", "Maidstone"]
+    },
+    "east-sussex": {
+      "name": "East Sussex",
+      "slug": "east-sussex",
+      "description": "East Sussex detailing and ceramic coating",
+      "uniquePoints": [
+        "Serving Crawley Down, East Grinstead, and surrounding areas",
+        "A22/A23 access from Brighton and coastal East Sussex",
+        "Collection service available for Eastbourne, Hastings, and Lewes",
+        "Full detailing, machine polishing, and Gtechniq ceramic coating"
+      ],
+      "localAreas": ["East Grinstead", "Uckfield", "Lewes", "Brighton", "Eastbourne", "Hastings"]
+    },
+    "essex": {
+      "name": "Essex",
+      "slug": "essex",
+      "description": "Essex ceramic coating and detailing",
+      "uniquePoints": [
+        "M25 corridor access for West Essex and Greater London borders",
+        "Enclosed collection from Brentwood, Chelmsford, and surrounding areas",
+        "Specialist in Essex-based supercar and luxury vehicle ceramic protection",
+        "Direct studio access via M25/M23"
+      ],
+      "localAreas": ["Brentwood", "Chelmsford", "Basildon", "Southend", "Colchester", "Harlow"]
+    },
+    "uk-nationwide": {
+      "name": "UK Nationwide",
+      "slug": "uk-nationwide",
+      "description": "Nationwide mobile detailing and enclosed collection",
+      "uniquePoints": [
+        "Fully insured enclosed vehicle transport across the UK",
+        "Multi-day bookings for vehicles from Scotland, Wales, North England",
+        "Specialist in rare, high-value, and limited-production vehicles",
+        "Secure workshop storage during extended paint correction and ceramic coating"
+      ],
+      "localAreas": []
+    }
+  },
+  "servingStatement": "Serving Surrey, West Sussex, London, Kent, Essex, East Sussex and UK nationwide."
+}
