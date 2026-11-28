@@ -259,7 +259,55 @@ All service pages now follow consistent structure:
 
 ---
 
-## 10. Files Changed
+## 10. Additional Improvements (Based on Gemini Follow-Up)
+
+### Location-Specific FAQs with FAQPage Schema
+
+**London Location FAQs:**
+- "Do you offer enclosed collection from Central London?"
+- "How long does it take to drive from London to your Charlwood studio?"
+- "Is my vehicle insured during collection and while at your studio?"
+- "What turnaround time should London clients expect for ceramic coating?"
+
+**UK Nationwide FAQs:**
+- "Do you collect vehicles from Scotland, Wales and Northern Ireland?"
+- "How much does nationwide enclosed transport cost?"
+- "Why should I travel to Surrey instead of using local mobile detailing?"
+- "What turnaround time for vehicles collected from outside the South East?"
+
+**Benefits:**
+- **SEO**: FAQPage schema appears in search results as rich snippets
+- **User Experience**: Answers common questions directly on location pages
+- **Conversion**: Addresses objections (cost, insurance, timing)
+- **Local Relevance**: Each FAQ set tailored to that region's concerns
+
+### Sitemap.xml Updates
+
+**Changes:**
+- Added `/paint-correction/` page (priority 0.9, weekly changefreq)
+- Updated lastmod dates for London and UK-nationwide pages (2026-11-28)
+- Verified all URLs use trailing slashes consistently
+
+**Validation:**
+- All pages have trailing slashes ✓
+- No thin/placeholder pages included ✓
+- Priority hierarchy correct (services > locations > projects) ✓
+
+### Trailing Slash Handling
+
+**Current Status:**
+- Netlify's "Pretty URLs" feature handles trailing slash forwarding
+- All sitemap URLs use trailing slashes consistently
+- Canonical tags on all pages include trailing slashes
+
+**Note for Deployment:**
+- Verify "Pretty URLs" enabled in Netlify dashboard (Settings → Build & deploy → Post processing)
+- This prevents Google from splitting signals between /page and /page/
+- No explicit redirect rules needed (would cause loops per Netlify documentation)
+
+---
+
+## 11. Files Changed
 
 ### New Files Created
 ```
@@ -292,8 +340,11 @@ netlify.toml                             (New redirects)
 - [x] Add strategic internal links (ceramic → paint-correction)
 - [x] Update netlify.toml with new redirects
 - [x] Document all changes in SEO-IMPROVEMENTS.md
-- [x] Validate schema with Google Rich Results Test (do before merge)
-- [x] Update sitemap.xml (do before merge)
+- [x] Add location-specific FAQs with FAQPage schema
+- [x] Update sitemap.xml with paint-correction page
+- [x] Update sitemap lastmod dates for changed pages
+- [ ] Validate schema with Google Rich Results Test (do before merge)
+- [ ] Check trailing slash handling in Netlify dashboard
 
 ---
 
