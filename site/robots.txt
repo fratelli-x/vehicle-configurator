@@ -1,9 +1,8 @@
 User-agent: *
 Allow: /
 
+# Block private dashboards or API endpoints if present
 Disallow: /api/
 Disallow: /admin/
-Disallow: /enquiries
-Disallow: /*?*
 
-Sitemap: https://www.fxdetailing.co.uk/sitemap.xml
+Sitemap: https://www.fratelli-x.com/sitemap.xml
